@@ -1,0 +1,10 @@
+numero_alunos = int(input("Digite a quantidade de alunos: "))
+numero_monitores = int(input("Digite a quantidade de monitores: "))
+numero_professores = int(input("Digite a quantidade de professores: "))
+resposta_positiva = "Pode ir"
+resposta_negativa = "Não pode ir"
+
+if numero_alunos + numero_monitores + numero_professores<= 30:
+  print(resposta_positiva)
+else:
+  print(resposta_negativa)
